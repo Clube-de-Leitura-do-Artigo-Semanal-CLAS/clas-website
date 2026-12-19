@@ -458,7 +458,7 @@ $equipaGestao = [
 
       <article class="event-card">
         <div class="event-card-media">
-          <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=800&auto=format&fit=crop&q=80" alt="Sessão de Leitura Semanal" loading="lazy">
+          <img src="/assets/img/galeria/05.jpg" alt="Sessão de Leitura Semanal" loading="lazy">
           <span class="event-badge">Sessão</span>
         </div>
         <div class="event-card-body">

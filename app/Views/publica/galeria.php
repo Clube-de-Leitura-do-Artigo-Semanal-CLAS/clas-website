@@ -4,7 +4,7 @@
 <?php
 $galeriaImagens = [
   [
-    'src'       => 'https://images.unsplash.com/photo-1547413749-3e0c1ba70695?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/01.jpg',
     'titulo'    => 'Leitura em Comunidade',
     'categoria' => 'sessoes',
     'label'     => 'Sessão',
@@ -13,7 +13,7 @@ $galeriaImagens = [
     'descricao' => 'Incentivo à leitura diária e construção de hábitos sólidos entre jovens leitores.',
   ],
   [
-    'src'       => 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/02.jpg',
     'titulo'    => 'Acervo e Leitura Partilhada',
     'categoria' => 'sessoes',
     'label'     => 'Sessão',
@@ -22,7 +22,7 @@ $galeriaImagens = [
     'descricao' => 'Sessão dedicada à pesquisa bibliográfica e selecção dos artigos debatidos semanalmente pela comunidade.',
   ],
   [
-    'src'       => 'https://images.unsplash.com/photo-1504051771394-dd2e66b2e08f?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/03.jpg',
     'titulo'    => 'Estudos & Apontamentos',
     'categoria' => 'sessoes',
     'label'     => 'Leitura',
@@ -31,7 +31,7 @@ $galeriaImagens = [
     'descricao' => 'Preparação dos guiões e fichas de leitura para as sessões presenciais.',
   ],
   [
-    'src'       => 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/04.jpg',
     'titulo'    => 'Estante de Obras Recomendadas',
     'categoria' => 'sessoes',
     'label'     => 'Leitura',
@@ -40,7 +40,7 @@ $galeriaImagens = [
     'descricao' => 'Livros e ensaios que orientam os ciclos temáticos do Clube de Leitura do Artigo Semanal.',
   ],
   [
-    'src'       => '/assets/img/gala-clas.jpg',
+    'src'       => '/assets/img/galeria/05.jpg',
     'titulo'    => 'Gala de Fim de Ano do CLAS',
     'categoria' => 'eventos',
     'label'     => 'Gala',
@@ -49,7 +49,7 @@ $galeriaImagens = [
     'descricao' => 'Uma celebração das nossas conquistas com todos os membros do clube no Restaurante Nucanto.',
   ],
   [
-    'src'       => 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/06.jpg',
     'titulo'    => 'Espaço de Estudo e Investigação',
     'categoria' => 'sessoes',
     'label'     => 'Biblioteca',
@@ -58,7 +58,7 @@ $galeriaImagens = [
     'descricao' => 'Ambiente de leitura e investigação para os encontros universitários do CLAS.',
   ],
   [
-    'src'       => 'https://images.unsplash.com/photo-1542304291-b9d13957968d?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/07.jpg',
     'titulo'    => 'Análise Crítica de Artigos',
     'categoria' => 'sessoes',
     'label'     => 'Debate',
@@ -67,7 +67,7 @@ $galeriaImagens = [
     'descricao' => 'Anotações e sínteses produzidas pelos membros durante os encontros semanais.',
   ],
   [
-    'src'       => '/assets/img/concurso-mwangole.jpg',
+    'src'       => '/assets/img/galeria/08.jpg',
     'titulo'    => '2ª Edição do Concurso Literário MwangoLê',
     'categoria' => 'concursos',
     'label'     => 'Concurso',
@@ -76,7 +76,7 @@ $galeriaImagens = [
     'descricao' => 'Cartaz oficial do desafio literário "Fazer Angola Ler Mais", realizado no IMETRO com prémios até 100.000 Kz.',
   ],
   [
-    'src'       => 'https://images.unsplash.com/photo-1478104718532-efe04cc3ff7f?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/09.jpg',
     'titulo'    => 'Ciclo de Leitura Contemporânea',
     'categoria' => 'concursos',
     'label'     => 'Desafio',
@@ -85,7 +85,7 @@ $galeriaImagens = [
     'descricao' => 'Obras selecionadas para preparação dos leitores nas rondas de perguntas e interpretação.',
   ],
   [
-    'src'       => 'https://images.unsplash.com/photo-1496469888073-80de7e952517?w=900&auto=format&fit=crop&q=80',
+    'src'       => '/assets/img/galeria/10.jpg',
     'titulo'    => 'Tarde Literária & Café',
     'categoria' => 'eventos',
     'label'     => 'Encontro',
