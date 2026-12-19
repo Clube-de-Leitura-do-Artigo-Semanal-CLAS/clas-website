@@ -1,77 +1,124 @@
 <?php $title = 'Contacto — CLAS'; ?>
 <?php ob_start(); ?>
 
-<section class="section section-bg" id="contacto">
+<section class="section section-bg contact-section" id="contacto">
   <div class="container">
-    <div class="section-header">
-      <div class="eyebrow">Fala connosco</div>
-      <h2>Contacte-nos</h2>
-      <p>Tem dúvidas sobre as nossas sessões semanais ou quer tornar-se membro? Estamos aqui para ouvir a sua perspectiva.</p>
-    </div>
+    <div class="contact-book">
+      <div class="contact-book-ribbon" aria-hidden="true"></div>
 
-    <div class="contact-grid">
-      <form class="contact-form" onsubmit="event.preventDefault(); alert('Formulário de exemplo — a ligar a um backend/serviço de e-mail.');">
-        <div class="form-row">
-          <div class="field">
-            <label for="nome">Nome</label>
-            <input type="text" id="nome" placeholder="O seu nome completo">
+      <div class="contact-grid">
+        <div class="contact-book-page contact-book-page--left contact-intro">
+          <div class="contact-page-folio">
+            <span>Capítulo · Contacto</span>
+            <span>Pág. 01</span>
           </div>
-          <div class="field">
-            <label for="email">E-mail</label>
-            <input type="email" id="email" placeholder="email@exemplo.com">
-          </div>
-        </div>
-        <div class="form-row full">
-          <div class="field">
-            <label for="assunto">Assunto</label>
-            <input type="text" id="assunto" placeholder="Em que podemos ajudar?">
-          </div>
-        </div>
-        <div class="form-row full">
-          <div class="field">
-            <label for="mensagem">Mensagem</label>
-            <textarea id="mensagem" placeholder="Escreva aqui a sua mensagem..."></textarea>
-          </div>
-        </div>
-        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
-      </form>
 
-      <div class="contact-side">
-        <h3>Canais Diretos</h3>
+          <h1 class="contact-title">Uma conversa,<br>novas leituras.</h1>
+          <p class="contact-lead">
+            Tem dúvidas sobre as nossas sessões semanais, quer tornar-se membro ou propor uma parceria? Estamos disponíveis para ouvir a sua perspectiva.
+          </p>
 
-        <div class="contact-channel">
-          <div class="channel-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2D1F0E" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          </div>
-          <div>
-            <div class="channel-label">Whatsapp da comunidade</div>
-            <div class="channel-value">+244 923 000 000</div>
-          </div>
-        </div>
-
-        <div class="contact-channel">
-          <div class="channel-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2D1F0E" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-          </div>
-          <div>
-            <div class="channel-label">Email</div>
-            <div class="channel-value">contacto@clas-artigo.ao</div>
-          </div>
+          <ul class="contact-points">
+            <li class="contact-point">
+              <span class="contact-point-dot" aria-hidden="true"></span>
+              <div>
+                <strong>WhatsApp da comunidade</strong>
+                <p>+244 923 000 000 — Resposta rápida sobre encontros, horários e adesão ao clube.</p>
+              </div>
+            </li>
+            <li class="contact-point">
+              <span class="contact-point-dot" aria-hidden="true"></span>
+              <div>
+                <strong>E-mail directo</strong>
+                <p>contacto@clas-artigo.ao — Para questões formais, submissões e propostas institucionais.</p>
+              </div>
+            </li>
+            <li class="contact-point">
+              <span class="contact-point-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Instagram oficial</strong>
+                <p>@clas.artigo.semanal — Acompanha os resumos semanais, eventos e novidades literárias.</p>
+              </div>
+            </li>
+            <li class="contact-point">
+              <span class="contact-point-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Concursos e Parcerias</strong>
+                <p>Quer apoiar o MwangoLê, participar na Gala do CLAS ou sugerir um livro? Escreva-nos ao lado.</p>
+              </div>
+            </li>
+          </ul>
         </div>
 
-        <div class="contact-channel">
-          <div class="channel-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2D1F0E" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        <form class="contact-form contact-book-page contact-book-page--right" id="contactForm" onsubmit="return handleContactSubmit(event)">
+          <div class="contact-page-folio">
+            <span>Deixe a sua mensagem</span>
+            <span>Pág. 02</span>
           </div>
-          <div>
-            <div class="channel-label">Instagram</div>
-            <div class="channel-value">@clas.artigo.semanal</div>
+
+          <div class="form-row full">
+            <div class="field">
+              <label for="email">E-mail <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
+            </div>
           </div>
-        </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="nome">Nome <span class="req">*</span></label>
+              <input type="text" id="nome" name="nome" placeholder="Ana" required>
+            </div>
+            <div class="field">
+              <label for="apelido">Apelido</label>
+              <input type="text" id="apelido" name="apelido" placeholder="Silva">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="assunto">Assunto <span class="req">*</span></label>
+              <select id="assunto" name="assunto" required>
+                <option value="" selected disabled>Selecionar tema</option>
+                <option value="inscricao">Inscrição no clube</option>
+                <option value="sessoes">Sessões semanais</option>
+                <option value="concurso">Concurso MwangoLê</option>
+                <option value="gala">Gala de Fim de Ano</option>
+                <option value="parcerias">Parcerias e outros</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="+244 923 000 000">
+            </div>
+          </div>
+
+          <div class="form-row full">
+            <div class="field">
+              <label for="mensagem">Mensagem <span class="req">*</span></label>
+              <textarea id="mensagem" name="mensagem" placeholder="Conte-nos a sua dúvida, sugestão ou como gostaria de participar..." required></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+          <p class="contact-feedback" id="contactFeedback" hidden>
+            Mensagem preparada! Em breve ligaremos este formulário ao envio directo por e-mail.
+          </p>
+        </form>
       </div>
     </div>
   </div>
 </section>
+
+<script>
+function handleContactSubmit(e) {
+  e.preventDefault();
+  var feedback = document.getElementById('contactFeedback');
+  if (feedback) {
+    feedback.hidden = false;
+  }
+  return false;
+}
+</script>
 
 <?php $content = ob_get_clean(); ?>
 <?php require __DIR__ . '/../layouts/publica.php'; ?>

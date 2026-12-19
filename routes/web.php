@@ -25,6 +25,7 @@ return [
     ['GET', '/contacto', \App\Controllers\Publica\ContactoController::class, 'index'],
     ['POST', '/contacto', \App\Controllers\Publica\ContactoController::class, 'enviar'],
     ['GET', '/eventos', \App\Controllers\Publica\HomeController::class, 'eventos'],
+    ['GET', '/galeria', \App\Controllers\Publica\HomeController::class, 'galeria'],
     ['GET', '/inscricao', \App\Controllers\Publica\HomeController::class, 'inscricao'],
     ['GET', '/membros', \App\Controllers\Publica\ListaMembrosController::class, 'index'],
     ['GET', '/membro/{id}', \App\Controllers\Publica\PerfilMembroController::class, 'show'],

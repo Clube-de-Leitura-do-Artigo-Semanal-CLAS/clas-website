@@ -28,10 +28,10 @@
           <?php if ($isLeader): ?>
             <div class="podium-trophy"><i class="bi bi-trophy-fill"></i></div>
           <?php endif; ?>
-          <div class="podium-avatar"></div>
+          <div class="podium-avatar"><?= htmlspecialchars($m['iniciais'] ?? mb_substr($m['nome_passe'], 0, 2)) ?></div>
           <div class="podium-rank"><?= $isLeader ? '#1 LÍDER' : '#' . $rank ?></div>
-          <div class="podium-name"><?= $m['nome_passe'] ?></div>
-          <div class="podium-pts"><?= $m['leituras'] ?><span>PTS</span></div>
+          <div class="podium-name"><?= htmlspecialchars($m['nome_passe']) ?></div>
+          <div class="podium-pts"><?= (int)($m['leituras'] ?? 0) ?><span>PTS</span></div>
         </a>
       <?php endforeach; ?>
     </div>
@@ -57,6 +57,10 @@
 
     <!-- Tabela de ranking (restantes membros) -->
     <div class="ranking-table">
+      <div class="ranking-head-bar">
+        <span>Índice Remissivo · Leitores</span>
+        <span>Registo Semanal</span>
+      </div>
       <div class="rank-row head">
         <div>Nº de processo</div>
         <div>Membro</div>
@@ -98,6 +102,7 @@
 const MEMBROS = <?= json_encode(array_map(fn($m) => [
   'p' => $m['numero_processo'],
   'n' => $m['nome_passe'],
+  'i' => $m['iniciais'] ?? '',
   'e' => $m['estado'],
 ], $membros), JSON_UNESCAPED_UNICODE) ?>;
 </script>
@@ -139,11 +144,12 @@ function semAcentos(s) {
 // Constroi o HTML de uma linha
 function linhaHTML(m) {
   const estadoLegivel = m.e.replace(/_/g, ' ');
+  const iniciais = m.i || m.n.trim().split(/\s+/).map(w => w[0] || '').slice(0, 2).join('').toUpperCase();
   return `
     <a href="/membro/${m.p}" class="rank-row member-row">
       <div class="rank-num">${m.p}</div>
       <div class="rank-member">
-        <div class="rank-avatar"></div>
+        <div class="rank-avatar">${iniciais}</div>
         <span>${m.n}</span>
       </div>
       <div class="rank-estado">

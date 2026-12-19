@@ -22,6 +22,11 @@ class HomeController
         require __DIR__ . '/../../Views/publica/eventos.php';
     }
 
+    public function galeria(): void
+    {
+        require __DIR__ . '/../../Views/publica/galeria.php';
+    }
+
     public function inscricao(): void
     {
         // Formulário de inscrição — decidir se fica aqui ou redireciona
